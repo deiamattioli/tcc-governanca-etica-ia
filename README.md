@@ -217,4 +217,4 @@ Este registro apresenta, para cada uma das 125 notas atribuídas no checklist de
 
 ## Como citar
 
-MEN, Andrea de Oliveira Mattioli. *Registro de codificação: governança ética de IA em negócios digitais*. Material complementar de TCC (MBA USP/Esalq), 2026. Disponível em: [inserir endereço do repositório].
+MEN, Andrea de Oliveira Mattioli. *Registro de codificação: governança ética de IA em negócios digitais*. Material complementar de TCC (MBA USP/Esalq), 2026. Disponível em: https://github.com/deiamattioli/tcc-governanca-etica-ia.
